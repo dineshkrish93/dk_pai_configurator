@@ -1,0 +1,1 @@
+{"availableWidgets":[{"id":"w1","name":"Omniverse Kit App","inputs":[],"outputs":[{"id":"out1","name":"App Data","dataType":"Any"}]},{"name":"test","inputs":[{"id":"1774103495364","name":"Port 1","dataType":"Any"}],"outputs":[],"id":"w_1774103485612"}],"canvasWidgets":[],"connections":[]}
