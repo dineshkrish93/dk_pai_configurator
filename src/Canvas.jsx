@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Widget from './Widget';
 
-function Canvas({ widgets, connections, onDropWidget, onAddConnection, onEditWidget, onRemoveWidget, onRemoveConnection, onMoveWidget, onShowToast }) {
+function Canvas({ widgets, connections, onDropWidget, onAddConnection, onRemoveWidget, onRemoveConnection, onMoveWidget, onShowToast }) {
     const [dragConnection, setDragConnection] = useState(null);
     const [renderedConnections, setRenderedConnections] = useState([]);
     const canvasRef = useRef(null);
@@ -172,7 +172,6 @@ function Canvas({ widgets, connections, onDropWidget, onAddConnection, onEditWid
                         widget={widget}
                         onPortMouseDown={handlePortMouseDown}
                         onPortMouseUp={handlePortMouseUp}
-                        onEditWidget={onEditWidget}
                         onRemoveWidget={onRemoveWidget}
                         onMoveWidget={onMoveWidget}
                     />

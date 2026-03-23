@@ -1,6 +1,6 @@
 import React from 'react';
 
-function Widget({ widget, onPortMouseDown, onPortMouseUp, onEditWidget, onRemoveWidget, onMoveWidget }) {
+function Widget({ widget, onPortMouseDown, onPortMouseUp, onRemoveWidget, onMoveWidget }) {
 
     const handleMouseDown = (e) => {
         // Ignore clicks on buttons, ports, or inputs
@@ -47,13 +47,6 @@ function Widget({ widget, onPortMouseDown, onPortMouseUp, onEditWidget, onRemove
                     <h3>{widget.name}</h3>
                 </div>
                 <div className="widget-actions" style={{ display: 'flex', gap: '4px' }}>
-                    <button
-                        className="edit-icon-btn widget-edit-btn"
-                        onClick={(e) => { e.stopPropagation(); onEditWidget(widget.instanceId); }}
-                        title="Edit Widget Instance"
-                    >
-                        ⚙️
-                    </button>
                     <button
                         className="edit-icon-btn widget-delete-btn"
                         onClick={(e) => { e.stopPropagation(); onRemoveWidget(widget.instanceId); }}

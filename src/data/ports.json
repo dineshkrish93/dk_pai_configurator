@@ -1,0 +1,24 @@
+{
+  "assignments": {
+    "dinesh": {
+      "signalingPort": 49100,
+      "webPort": 8080,
+      "streamPort": 47998
+    },
+    "admin": {
+      "signalingPort": 49101,
+      "webPort": 8081,
+      "streamPort": 47999
+    },
+    "testuser": {
+      "signalingPort": 49102,
+      "webPort": 8082,
+      "streamPort": 48000
+    },
+    "user1": {
+      "signalingPort": 49103,
+      "webPort": 8083,
+      "streamPort": 48001
+    }
+  }
+}

@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 
 const STEPS = [
     'Deployment initiated',
-    'Deployment Template Created',
-    'Deployment Done'
+    'deployment manifest is being cooked',
+    'Done'
 ];
 
 function ProgressBar({ currentStep }) {
